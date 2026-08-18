@@ -1,0 +1,5 @@
+---
+import { waLink } from '../data/site';
+const { label = 'Agendar primeira consulta', class: className = '' } = Astro.props;
+---
+<a class={`button ${className}`} href={waLink} target="_blank" rel="noopener noreferrer" aria-label={`${label} pelo WhatsApp`}>{label}<span aria-hidden="true">↗</span></a>
